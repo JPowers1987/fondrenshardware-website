@@ -1,8 +1,8 @@
-version: 1.27.0
+version: 1.28.0
 files:
-  - url: https://github.com/JPowers1987/fondrenshardware-website/releases/download/pos-v1.27.0/Store-POS-Setup-1.27.0.exe
-    sha512: pDo6z04+iVIAa4TiFvwzKxwkil+NWcukEpoxvCkxKTkhW1CNmlFOM2kYYMOPeZEgvp65vVNxIM3Fr9fv9P5BkA==
-    size: 125732156
-path: https://github.com/JPowers1987/fondrenshardware-website/releases/download/pos-v1.27.0/Store-POS-Setup-1.27.0.exe
-sha512: pDo6z04+iVIAa4TiFvwzKxwkil+NWcukEpoxvCkxKTkhW1CNmlFOM2kYYMOPeZEgvp65vVNxIM3Fr9fv9P5BkA==
-releaseDate: '2026-12-02T17:03:37.654Z'
+  - url: https://github.com/JPowers1987/fondrenshardware-website/releases/download/pos-v1.28.0/Store-POS-Setup-1.28.0.exe
+    sha512: l6dsNm5TSYqzg4CYenvKJdokByXIu1A45ZCR4bcviRZAGOeqzegtzIzu/2bifkidqIoVfVZdwGnXjUaGI/aRyg==
+    size: 125740110
+path: https://github.com/JPowers1987/fondrenshardware-website/releases/download/pos-v1.28.0/Store-POS-Setup-1.28.0.exe
+sha512: l6dsNm5TSYqzg4CYenvKJdokByXIu1A45ZCR4bcviRZAGOeqzegtzIzu/2bifkidqIoVfVZdwGnXjUaGI/aRyg==
+releaseDate: '2026-12-04T20:04:01.475Z'
